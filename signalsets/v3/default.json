@@ -92,7 +92,7 @@
   ]},
 { "hdr": "743", "rax": "763", "fcm1": true, "dbg": true, "cmd": {"22": "0E01"}, "freq": 30, "filter": { "from": 2023 },
   "signals": [
-    {"id": "TRITON_ODO_743", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "TRITON_ODO_743", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "743", "rax": "763", "fcm1": true, "dbg": true, "cmd": {"22": "0E03"}, "freq": 1, "filter": { "from": 2023 },
   "signals": [
@@ -164,7 +164,7 @@
   ]},
 { "hdr": "784", "rax": "785", "fcm1": true, "dbg": true, "cmd": {"21": "54"}, "freq": 30, "filter": { "from": 2023 },
   "signals": [
-    {"id": "TRITON_ODO_784", "path": "Trips", "fmt": {"bix": 24, "len": 16, "max": 1677696, "mul": 128, "div": 5, "unit": "kilometers" }, "name": "Odometer"}
+    {"id": "TRITON_ODO_784", "path": "Trips", "fmt": {"bix": 24, "len": 16, "max": 1677696, "mul": 128, "div": 5, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
 { "hdr": "7B6", "rax": "7B7", "fcm1": true, "cmd": {"21": "13"}, "freq": 1, "dbgfilter": { "to": 2017, "from": 2019 },
   "signals": [
@@ -365,7 +365,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "4002"}, "freq": 0.25, "filter": { "from": 2023 },
   "signals": [
-    {"id": "TRITON_RPM", "path": "Movement", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "rpm" }, "name": "Engine speed"}
+    {"id": "TRITON_RPM", "path": "Movement", "fmt": { "len": 8, "max": 6375, "mul": 25, "unit": "rpm" }, "name": "Engine speed", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "403B"}, "freq": 5, "filter": { "from": 2023 },
   "signals": [
@@ -447,7 +447,7 @@
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "4534"}, "freq": 5, "filter": { "from": 2023 },
   "signals": [
-    {"id": "TRITON_OIL_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Oil temperature"}
+    {"id": "TRITON_OIL_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "4535"}, "freq": 1, "filter": { "from": 2023 },
   "signals": [
@@ -467,7 +467,7 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "150D"}, "freq": 0.25, "filter": { "from": 2023 },
   "signals": [
-    {"id": "TRITON_RPM_DA18",            "path": "Movement", "fmt": {           "len": 16, "max": 8191,               "div": 8,              "unit": "rpm"          }, "name": "Engine speed"},
+    {"id": "TRITON_RPM_DA18",            "path": "Movement", "fmt": {           "len": 16, "max": 8191,               "div": 8,              "unit": "rpm"          }, "name": "Engine speed",          "suggestedMetric": "engineSpeed"},
     {"id": "TRITON_THROTTLE_PEDAL_SENS", "path": "Engine",   "fmt": {"bix": 16, "len": 16, "max": 8191,               "div": 8,              "unit": "percent"      }, "name": "Throttle pedal sensor"},
     {"id": "TRITON_STATIC_ENG_TQ",       "path": "Engine",   "fmt": {"bix": 32, "len": 16, "max": 32367, "min": -400, "div": 2, "add": -400, "unit": "newtonMeters" }, "name": "Static engine torque"}
   ]},
@@ -477,7 +477,7 @@
     {"id": "TRITON_OUTPUT_SHFT_SPD", "path": "Movement",     "fmt": {"bix": 24, "len": 16, "max": 32767,                        "div": 2,             "unit": "rpm"               }, "name": "Output shaft speed"},
     {"id": "TRITON_ATF_T_PIPE",      "path": "Transmission", "fmt": {"bix": 40, "len": 8,  "max": 205,   "min": -50,                      "add": -50, "unit": "celsius"           }, "name": "Transmission fluid temperature, pipe"},
     {"id": "TRITON_ATF_T_PAN",       "path": "Transmission", "fmt": {"bix": 48, "len": 8,  "max": 205,   "min": -50,                      "add": -50, "unit": "celsius"           }, "name": "Transmission fluid temperature, pan"},
-    {"id": "TRITON_VSS",             "path": "Movement",     "fmt": {"bix": 56, "len": 8,  "max": 714,               "mul": 14, "div": 5,             "unit": "kilometersPerHour" }, "name": "Vehicle speed"},
+    {"id": "TRITON_VSS",             "path": "Movement",     "fmt": {"bix": 56, "len": 8,  "max": 714,               "mul": 14, "div": 5,             "unit": "kilometersPerHour" }, "name": "Vehicle speed",                        "suggestedMetric": "speed"},
     {"id": "TRITON_GEAR",            "path": "Transmission", "fmt": {"bix": 72, "len": 8,  "max": 255,                                                "unit": "scalar"            }, "name": "Gear"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "150F"}, "freq": 1, "filter": { "from": 2023 },
